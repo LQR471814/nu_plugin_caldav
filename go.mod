@@ -3,7 +3,7 @@ module github.com/LQR471814/nu_plugin_caldav
 go 1.25.0
 
 require (
-	github.com/LQR471814/nu-plugin v0.0.0-20260907142409-f7b80daa5f08
+	github.com/LQR471814/nu-plugin v0.0.0-20261104043740-23a89302c419
 	github.com/emersion/go-ical v0.0.0-20250609112844-439c63cef608
 	github.com/emersion/go-webdav v0.7.0
 	github.com/google/uuid v1.6.0
