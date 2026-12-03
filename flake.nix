@@ -24,7 +24,7 @@
 
         src = ./.;
 
-        vendorHash = "sha256-1/+libcvJhPxZFRS6vkZoakISFZ8YJxywvpBXTryIBM=";
+        vendorHash = "sha256-KGlIIlTvha/U1lnxm9BWH0sC64mVq3JZyiQwvdjrW24=";
         subPackages = [ "." ];
       };
 
